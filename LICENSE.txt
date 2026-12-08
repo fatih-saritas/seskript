@@ -1,0 +1,27 @@
+Seskript – MIT Lisansı
+
+Copyright (c) 2026 [ADINIZ SOYADINIZ]
+
+Bu yazılımın ve ilgili belge dosyalarının ("Yazılım") bir kopyasını edinen herkese,
+Yazılımı kısıtlama olmaksızın kullanma, kopyalama, değiştirme, birleştirme, yayımlama,
+dağıtma, alt lisanslama ve/veya satma hakkı, aşağıdaki koşullar çerçevesinde ücretsiz
+olarak verilir:
+
+Yukarıdaki telif hakkı bildirimi ve bu izin bildirimi, Yazılımın tüm kopyalarına veya
+önemli bölümlerine eklenecektir.
+
+YAZILIM "OLDUĞU GİBİ" SUNULUR; AÇIK VEYA ZIMNİ HİÇBİR GARANTİ VERİLMEZ. YAZARLAR VEYA
+TELİF HAKKI SAHİPLERİ, YAZILIMDAN VEYA YAZILIMIN KULLANIMINDAN DOĞAN HİÇBİR İDDİA,
+ZARAR VEYA YÜKÜMLÜLÜKTEN SORUMLU TUTULAMAZ.
+
+-----------------------------------------------------------------------
+Üçüncü taraf bileşenler (Seskript ile birlikte DAĞITILMAZ; kurulum sırasında
+resmi kaynaklarından kullanıcının bilgisayarına indirilir):
+
+- OpenAI Whisper – MIT Lisansı – https://github.com/openai/whisper
+- FFmpeg – LGPL/GPL – https://ffmpeg.org (Gyan.dev derlemesi, winget ile)
+- Python – PSF Lisansı – https://www.python.org
+- PyTorch – BSD tarzı lisans – https://pytorch.org
+
+Adobe ve Premiere Pro, Adobe Inc.'in tescilli markalarıdır. Seskript, Adobe veya
+OpenAI ile bağlantılı değildir ve onlar tarafından onaylanmamıştır.
