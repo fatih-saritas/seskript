@@ -1,6 +1,6 @@
 Seskript – MIT Lisansı
 
-Copyright (c) 2026 [ADINIZ SOYADINIZ]
+Copyright (c) 2026 seskript
 
 Bu yazılımın ve ilgili belge dosyalarının ("Yazılım") bir kopyasını edinen herkese,
 Yazılımı kısıtlama olmaksızın kullanma, kopyalama, değiştirme, birleştirme, yayımlama,
